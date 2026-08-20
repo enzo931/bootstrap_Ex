@@ -1,9 +1,9 @@
-🏭 Interface Dashboard Industrial - SENAI
+**🏭 Interface Dashboard Industrial - SENAI**
 Esta é uma landing page responsiva que simula a interface de um painel de monitoramento industrial para controle de eficiência (OEE) de máquinas.
 
 O projeto foi desenvolvido como um protótipo visual estático utilizando o framework Bootstrap.
 
-🎨 O que foi construído
+**🎨 O que foi construído**
 Navbar e Alertas: Barra superior com a marca e banner de notificação.
 
 Cards de Indicadores: Exibição do status das prensas com cores dinâmicas e indicadores em porcentagem (92%, 68%, 41% e 38%).
@@ -12,12 +12,12 @@ Tabela de Dados: Exibição simplificada em estilo dark para listagem das máqui
 
 Formulário de Filtros: Área inferior com campos de seleção e botões de ação visual.
 
-🛠️ Tecnologias
+**🛠️ Tecnologias**
 HTML5
 
 Bootstrap 5
 
-🚀 Como Visualizar
+**🚀 Como Visualizar**
 Faça o download ou clone este repositório:
 
 Bash
