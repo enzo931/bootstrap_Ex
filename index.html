@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background: #003366">
+        <div class="container-fluid">
+            <span class="navbar-brand fw-bold">SENAI</span>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Máquinas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Consultas</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container-fluid">
+        <div class="row min-vh-100 justify-content-center">
+            <main class="col-xl-9">
+                <div class="alert alert-warning alert-dismissible fade show mx-auto" role="alert"
+                    style="max-width: 800px;">
+                    <strong>Atenção:</strong> 1 máquinas em manutenção ...
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fechar"></button>
+                </div>
+
+                <div class="row g-3 justify-content-center">
+                    <div class="col-md-6 col-xl-3">
+                        <div class="card text-bg-success h-100" style="width: 18rem;">
+                            <div class="card-body text-center">
+                                <h3 class="h6">Prensa P-01</h3>
+                                <p class="display-6 fw-bold mb-1">92%</p>
+                                <p class="small mb-2">OEE</p>
+                                <span class="badge bg-light text-dark">Ativa</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-xl-3">
+                        <div class="card text-bg-warning h-100" style="width: 18rem;">
+                            <div class="card-body text-center">
+                                <h3 class="h6">Prensa P-02</h3>
+                                <p class="display-6 fw-bold mb-1">68%</p>
+                                <p class="small mb-2">OEE</p>
+                                <span class="badge text-bg-warning">Em manutenção</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-xl-3">
+                        <div class="card text-bg-danger h-100" style="width: 18rem;">
+                            <div class="card-body text-center">
+                                <h3 class="h6">Prensa P-03</h3>
+                                <p class="display-6 fw-bold mb-1">41%</p>
+                                <p class="small mb-2">OEE</p>
+                                <span class="badge text-bg-danger">Parada</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-xl-3">
+                        <div class="card text-bg-danger h-100" style="width: 18rem;">
+                            <div class="card-body text-center">
+                                <h3 class="h6">Prensa P-04</h3>
+                                <p class="display-6 fw-bold mb-1">38%</p>
+                                <p class="small mb-2">OEE</p>
+                                <span class="badge text-bg-danger">Parada</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+            <section class="bg-light p-3 rounded-3 shadow-sm mb-4">
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover
+                  align-middle table-dark">
+                        <thead>
+                            <tr class="table-dark">
+                                <th>Máquina</th>
+                                <th>Status</th>
+                                <th>OEE</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Prensa P-01</td>
+                                <td><span class="badge text-bg-success">Ativa</span></td>
+                                <td>92%</td>
+                            </tr>
+                            <tr>
+                                <td>Prensa P-02</td>
+                                <td><span class="badge text-bg-warning">Em manutenção</span></td>
+                                <td>68%</td>
+                            </tr>
+                            <tr>
+                                <td>Prensa P-03</td>
+                                <td><span class="badge text-bg-danger">Parada</span></td>
+                                <td>41%</td>
+                            </tr>
+                            <tr>
+                                <td>Prensa P-04</td>
+                                <td><span class="badge text-bg-danger">Parada</span></td>
+                                <td>38%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="bg-light p-3 rounded-3 shadow-sm mb-4">
+                <h2 class="h4">Filtros</h2>
+                <form class="row g-3 align-items-end" action="#">
+                    <div class="col-md-4">
+                        <label for="planta" class="form-
+                    label">Planta</label>
+                        <select id="planta" class="form-select">
+                            <option value="1">Planta 1</option>
+                            <option value="2">Planta 2</option>
+                            <option value="3">Planta 3</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="status" class="form-
+                    label">Status</label>
+                        <select id="status" class="form-select">
+                            <option value="1">Ativa</option>
+                            <option value="2">Inativa</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4 d-flex gap-2">
+                        <button type="submit" class="btn btn-primary">Filtrar</button>
+                        <button type="reset" class="btn btn-outline-secondary">Limpar</button>
+                        <button type="button" class="btn btn-success" data-bs-toggle="modal"
+                            data-bs-target="#modalCadastroMaquina">Cadastrar máquina</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalCadastroMaquina" tabindex="-1" aria-labelledby="modalCadastroMaquinaLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalCadastroMaquinaLabel">Cadastro de máquina</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <form>
+                    <div class="modal-body">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="nomeMaquina" class="form-label">Nome da máquina</label>
+                                <input type="text" class="form-control" id="nomeMaquina" placeholder="Ex: Prensa P-05">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="codigoMaquina" class="form-label">Código</label>
+                                <input type="text" class="form-control" id="codigoMaquina" placeholder="Ex: P-05">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="planta" class="form-label">Planta</label>
+                                <select id="planta" class="form-select">
+                                    <option value="1">Planta 1</option>
+                                    <option value="2">Planta 2</option>
+                                    <option value="3">Planta 3</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="statusMaquina" class="form-label">Status</label>
+                                <select id="statusMaquina" class="form-select">
+                                    <option value="ativa">Ativa</option>
+                                    <option value="manutencao">Em manutenção</option>
+                                    <option value="parada">Parada</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="oeeMaquina" class="form-label">OEE (%)</label>
+                                <input type="number" class="form-control" id="oeeMaquina" min="0" max="100" value="0">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="tipoMaquina" class="form-label">Tipo</label>
+                                <select id="tipoMaquina" class="form-select">
+                                    <option value="prensa">Prensa</option>
+                                    <option value="montagem">Montagem</option>
+                                    <option value="usinagem">Usinagem</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="obsMaquina" class="form-label">Observações</label>
+                                <textarea class="form-control" id="obsMaquina" rows="3"
+                                    placeholder="Descreva detalhes da máquina..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                        <button type="submit" class="btn btn-primary">Salvar máquina</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</html>
